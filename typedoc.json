@@ -1,0 +1,10 @@
+{
+    "entryPoints": [
+        "app/ruleparser.ts"
+    ],
+    "out": "docs",
+    "includeVersion": true,
+    "excludePrivate": true,
+    "excludeExternals": true,
+    "tsconfig": "./tsconfig.json"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rules-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "encore.dev": "^1.48.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "jsdoc": "^4.0.4",
+    "typedoc": "^0.28.5",
+    "typescript": "^5.3.3"
+  }
+}
